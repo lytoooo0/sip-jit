@@ -1,6 +1,6 @@
 # sip-jit
 
-An JIT example of adding two integers
+A JIT example of adding two integers
 
 ## Compilation
 ```bash
